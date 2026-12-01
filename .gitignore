@@ -7,6 +7,8 @@ coverage
 dist
 **/.vite
 
+vault-demo
+
 misc.sh
 misc.txt
 
