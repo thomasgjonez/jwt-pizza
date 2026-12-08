@@ -70,7 +70,7 @@ _Thomas Jones against `pizza-service.pizza-tgjones.click`._
 
 ## Peer Attacks
 
-_Thomas Jones against `[partner target URL]`._
+_Thomas Jones against Spencer._
 
 ### Attack 1 — SQL injection in `/api/user/:id` endpoint
 
@@ -190,7 +190,7 @@ _Thomas Jones against `[partner target URL]`._
 
 ## Partner Attacks
 
-### My Peer attacks
+### My Peer's attacks
 
 #### Peer Attack 1: Default Admin
 
@@ -258,6 +258,6 @@ _Thomas Jones against `[partner target URL]`._
 | Description    | Doesn't log out users after a significant period of time                                                              |
 | Images         | ![No Expiration attack](./images/peerAttackNoSessionExpire.png) The token doesn't expire when the database spins down |
 
-## Combined Summary of Learnings
+## Summary of Learnings
 
 It was neat to do the penetration testing. We learned that your main security should be routed through the service, making sure you sanitize requests and authenticate everything, since every successful attack came from hitting the API directly rather than the front end. CORS is also an interesting thing to secure, as you should only allow your own site to access the back end rather than reflecting any origin.
